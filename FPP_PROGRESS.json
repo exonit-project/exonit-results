@@ -1,24 +1,24 @@
 {
   "by_device_kind": {
-    "cpu": 141822,
-    "gpu": 463637
+    "cpu": 143390,
+    "gpu": 467298
   },
   "by_verdict": {
-    "candidate": 494052,
-    "likely_fp": 111116,
-    "validated": 291
+    "candidate": 497478,
+    "likely_fp": 112916,
+    "validated": 294
   },
-  "computed": 605459,
-  "computed_share": 0.6398,
+  "computed": 610688,
+  "computed_share": 0.6453,
   "imported_in_force": 218514,
   "imported_synthetic_aperture": 1,
   "invalid_only": 0,
   "planned_total": 946362,
-  "since_previous_publication": 5421,
+  "since_previous_publication": 5229,
   "stable_by_verdict": {
-    "candidate": 92006,
-    "likely_fp": 111116,
-    "validated": 291
+    "candidate": 93327,
+    "likely_fp": 112916,
+    "validated": 294
   },
-  "unstable": 402046
+  "unstable": 404151
 }
