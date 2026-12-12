@@ -4,10 +4,10 @@ FPP values computed with the current engine, one per candidate signal; a candida
 
 | item | value |
 | --- | ---: |
-| computed | 762,444 |
+| computed | 767,838 |
 | planned total | 946,362 |
-| computed share | 0.8057 |
-| unstable | 453,379 |
+| computed share | 0.8114 |
+| unstable | 454,697 |
 | imported in force | 218,514 |
 | imported synthetic aperture | 1 |
 | invalid only | 0 |
@@ -16,20 +16,20 @@ FPP values computed with the current engine, one per candidate signal; a candida
 
 | verdict | computed | stable |
 | --- | ---: | ---: |
-| candidate | 587,566 | 134,187 |
-| likely_fp | 174,448 | 174,448 |
-| validated | 430 | 430 |
+| candidate | 590,540 | 135,843 |
+| likely_fp | 176,865 | 176,865 |
+| validated | 433 | 433 |
 
 ## By device kind
 
 | device kind | computed |
 | --- | ---: |
-| cpu | 188,063 |
-| gpu | 574,381 |
+| cpu | 189,533 |
+| gpu | 578,305 |
 
 **Unstable**: the Monte-Carlo estimate rests on too few effective samples of its dominant scenario: the value can change if recomputed, and such a result is never reported above 'candidate'.
 
-since the previous publication: +5272
+since the previous publication: +5394
 
 What is not being recomputed is listed in `FPP_NOT_RECOMPUTED.md`.
 
